@@ -4,7 +4,7 @@ Backlog de skills para o time da Medre. Prioridade pensada em frequência de uso
 
 ## Em andamento
 
-- `identidade-visual-medre` (plugin `medre-marca`): marca em rascunho (paleta e fonte tiradas do logo e do ERP). Falta validar com a Medre, logos em SVG, contatos da assinatura e um template aprovado.
+- `identidade-visual-medre` (plugin `medre-marca`): marca tirada de materiais reais da Medre. Falta a Medre validar, o wordmark e o símbolo em SVG e o nome da fonte dos títulos.
 
 ## Prioridade alta
 

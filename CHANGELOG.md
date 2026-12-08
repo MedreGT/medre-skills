@@ -1,11 +1,15 @@
 # Changelog
 
-## Não publicado
+## v0.2.0
 
-- Marca preenchida em rascunho a partir do logo e do ERP: paleta preto, branco e verde-limão (#C6FF00), verde Medre (#65A30D) e fonte Geist. Falta validar com a Medre.
-- Regras de contraste do verde-limão (nunca como texto sobre branco, texto sobre ele sempre preto) no SKILL.md, em paleta.md e formatos.md.
+- Marca refeita a partir de materiais reais da Medre (onboarding, calendário editorial e manuais de 2026): verde-limão #BAFF00, preto #070707, off-white #F0F0EC, verde-oliva #8FB800 para rótulos em fundo claro; sai o verde #65A30D do ERP.
+- Tipografia: Montserrat (corpo), Anton (números e sobretítulos), Instrument Serif itálico (detalhe) e Inter Tight nos títulos (equivalente, a confirmar). Sai a Geist.
+- Tom de voz: trata o cliente por "tu" e usa "a gente"; assinatura com medregt.com.br, @medregt e Pelotas/RS.
+- formatos.md com os elementos que se repetem nas peças da Medre (marcador quadrado, triângulo, cards, pílulas, linha do tempo, rodapé numerado).
+- templates/estruturas.md descreve calendário editorial, deck de onboarding, manual de processo e documento interno longo, sem dados de clientes.
+- Regras de contraste do verde-limão (nunca texto sobre fundo claro, texto sobre ele sempre preto).
 - Símbolo da Medre em PNG adicionado em assets/logos.
-- build-skills.sh empacota com Python em vez de `zip`, para rodar também no Git Bash do Windows.
+- build-skills.sh empacota com Python em vez de `zip` e ignora o atalho falso do `python3` no Windows.
 
 ## v0.1.0
 

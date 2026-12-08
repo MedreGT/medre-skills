@@ -1,9 +1,5 @@
 # Templates
 
-Coloque aqui exemplos de entregas aprovadas pela Medre, sem dados sensíveis de clientes (troque nomes e números se precisar). Sugestões:
+`estruturas.md` descreve, página a página, entregas aprovadas da Medre: calendário editorial, deck de onboarding de cliente, manual de processo e documento interno longo.
 
-- `relatorio-mensal-exemplo.md` ou `.pdf`: relatório de performance de campanha
-- `proposta-exemplo.md` ou `.pdf`: proposta comercial
-- `apresentacao-exemplo.pdf`: deck de resultados
-
-Um exemplo real vale mais do que muitas regras escritas. Quando adicionar um template, cite o arquivo em `../SKILL.md` na seção "Templates".
+Este repositório é público. Não coloque aqui arquivos com dados de clientes nem documentos de uso interno. Para registrar uma entrega nova, descreva a estrutura dela em `estruturas.md`, ou adicione um exemplo com nomes e números fictícios.
