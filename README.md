@@ -1,0 +1,45 @@
+# Skills da Medre para o Claude
+
+Repositório oficial das skills do Claude usadas pelo time da Medre. Cada skill ensina o Claude a fazer uma tarefa do jeito da Medre: com a nossa identidade visual, nossa estrutura de entrega e nosso tom de voz.
+
+## Skills disponíveis
+
+| Skill | O que faz | Prompt de teste |
+|---|---|---|
+| `identidade-visual-medre` | Aplica paleta, tipografia, logo e padrão de entrega da Medre em qualquer documento, apresentação, planilha, PDF ou página | "Faz um relatório de uma página para a Medre explicando o que é tráfego pago" |
+
+Ideias de próximas skills: [docs/ideias-de-skills.md](docs/ideias-de-skills.md)
+
+## Como instalar (jeito fácil)
+
+1. No Claude, abra **Settings > Capabilities** e ative **Code execution and file creation**.
+2. Abra uma conversa nova e cole:
+
+   > Quero instalar as skills da Medre no meu Claude. O repositório é https://github.com/MedreGT/medre-skills. Siga as instruções do INSTALL.md e me entregue cada skill pronta para eu salvar.
+
+3. Para cada skill que o Claude entregar, clique para salvar no card que aparece na conversa.
+4. Rode o prompt de teste da tabela acima numa conversa nova.
+
+## Como instalar (jeito manual)
+
+1. Ative **Code execution and file creation** (passo 1 acima).
+2. Baixe o `.zip` da skill na página de [Releases](../../releases).
+3. No Claude, vá até a área de skills (Customize > Skills), envie o `.zip` e deixe a skill ativada.
+4. Rode o prompt de teste.
+
+## Atualizações
+
+Quando uma skill mudar, sai uma nova versão em Releases e o time recebe um aviso com o que mudou. Para atualizar, instale a versão nova do mesmo jeito (pelo prompt ou manualmente) e remova a antiga, se ela continuar aparecendo.
+
+## Para quem mantém o repositório
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md): como criar uma skill nova, testar e publicar uma versão.
+
+## Uso no Claude Code
+
+Este repositório também é um marketplace de plugins do Claude Code:
+
+```
+/plugin marketplace add MedreGT/medre-skills
+/plugin install medre-marca@medre-skills
+```

@@ -1,0 +1,17 @@
+{
+  "name": "medre-skills",
+  "owner": {
+    "name": "Medre"
+  },
+  "metadata": {
+    "description": "Skills do Claude para o time da Medre: identidade visual, tráfego, CS e entregas.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "medre-marca",
+      "source": "./plugins/medre-marca",
+      "description": "Identidade visual e padrão de entrega da Medre para documentos, apresentações, planilhas, PDFs e páginas."
+    }
+  ]
+}
