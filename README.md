@@ -7,6 +7,7 @@ Repositório oficial das skills do Claude usadas pelo time da Medre. Cada skill 
 | Skill | O que faz | Prompt de teste |
 |---|---|---|
 | `identidade-visual-medre` | Aplica paleta, tipografia, logo e padrão de entrega da Medre em qualquer documento, apresentação, planilha, PDF ou página | "Faz um relatório de uma página para a Medre explicando o que é tráfego pago" |
+| `analise-atendimento-cliente` | Analisa o atendimento comercial (WhatsApp) de um cliente na semana: onde o lead se perde, números com base fixa, recomendações para o cliente e ajustes do lado da Medre | "Faz a análise de atendimento do cliente X da semana passada" |
 
 Ideias de próximas skills: [docs/ideias-de-skills.md](docs/ideias-de-skills.md)
 
@@ -42,4 +43,5 @@ Este repositório também é um marketplace de plugins do Claude Code:
 ```
 /plugin marketplace add MedreGT/medre-skills
 /plugin install medre-marca@medre-skills
+/plugin install medre-trafego@medre-skills
 ```

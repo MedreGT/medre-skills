@@ -12,6 +12,11 @@
       "name": "medre-marca",
       "source": "./plugins/medre-marca",
       "description": "Identidade visual e padrão de entrega da Medre para documentos, apresentações, planilhas, PDFs e páginas."
+    },
+    {
+      "name": "medre-trafego",
+      "source": "./plugins/medre-trafego",
+      "description": "Skills de tráfego pago e atendimento comercial dos clientes da Medre: análises, relatórios e diagnósticos no padrão da Medre."
     }
   ]
 }

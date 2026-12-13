@@ -24,8 +24,9 @@ medre-skills/
 Plugins atuais:
 
 - `medre-marca`: identidade visual e padrões de entrega.
+- `medre-trafego`: tráfego pago e atendimento comercial dos clientes.
 
-Plugins previstos (ver `docs/ideias-de-skills.md`): `medre-trafego`, `medre-cs`, `medre-comercial`, `medre-dev`.
+Plugins previstos (ver `docs/ideias-de-skills.md`): `medre-cs`, `medre-comercial`, `medre-dev`.
 
 ## Criar uma skill nova
 

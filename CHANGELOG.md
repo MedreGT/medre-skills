@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.0
+
+- Plugin novo `medre-trafego` com a skill `analise-atendimento-cliente`: análise semanal do atendimento comercial de um cliente, com resumo para o canal do ERP, documento em 9 seções e tabela de métricas com definição e base fixas (referencias/metricas.md).
+
 ## v0.2.0
 
 - Marca refeita a partir de materiais reais da Medre (onboarding, calendário editorial e manuais de 2026): verde-limão #BAFF00, preto #070707, off-white #F0F0EC, verde-oliva #8FB800 para rótulos em fundo claro; sai o verde #65A30D do ERP.
