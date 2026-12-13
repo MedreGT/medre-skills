@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.5.0
+
+- Skill `mensagem-resultados-mes` no plugin `medre-trafego`: mensagem mensal de resultados para o cliente no formato do squad (abertura com o link do Criativivo, blocos de tráfego pago e Instagram orgânico com vitórias, leitura do conteúdo, desafios e próximos passos) e nota para o coordenador com notas internas deixadas de fora, o que confirmar e as fontes. Exemplo fictício em referencias/exemplo.md.
+
 ## v0.4.0
 
 - Plugin novo `medre-social` com a skill `calendario-editorial`: calendário para o cliente aprovar na estrutura do calendário da Medre e pacote interno do squad com linha de raciocínio, pilares, checagens de data (referencias/checagens.md), briefing para design e edição, roteiro de captação e pendências.

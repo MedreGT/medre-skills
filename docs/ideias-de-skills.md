@@ -8,6 +8,7 @@ Backlog de skills para o time da Medre. Prioridade pensada em frequência de uso
 - `analise-atendimento-cliente` (plugin `medre-trafego`): primeira versão testada com caso fictício. Falta testar com dados reais do Lead Tracker e validar o formato com a Laura e os gestores.
 
 - `calendario-editorial` (plugin `medre-social`): primeira versão testada com caso fictício. Falta testar com um cliente real e validar com o time de social media.
+- `mensagem-resultados-mes` (plugin `medre-trafego`): feita a partir das mensagens mensais do Squad Academias e testada com casos fictícios. Falta testar com um mês real e validar com o Mau e os coordenadores. Cobre a mensagem que vai ao cliente; o relatório completo continua no Criativivo.
 
 ## Prioridade alta
 
