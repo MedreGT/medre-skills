@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.6.0
+
+- Plugin novo `medre-cs` com a skill `onboarding-cliente`: kit do coordenador para o cliente que acabou de fechar, seguindo o manual de onboarding da Medre (referencias/etapas.md). Entrega o cronograma com datas reais e responsáveis, a pauta da reunião de onboarding com perguntas apontando a resposta do diagnóstico e o quadro de acessos, as mensagens de agendamento e de D+1 e a nota interna (promessa do comercial, desconto, choque com férias ou feriado).
+
 ## v0.5.0
 
 - Skill `mensagem-resultados-mes` no plugin `medre-trafego`: mensagem mensal de resultados para o cliente no formato do squad (abertura com o link do Criativivo, blocos de tráfego pago e Instagram orgânico com vitórias, leitura do conteúdo, desafios e próximos passos) e nota para o coordenador com notas internas deixadas de fora, o que confirmar e as fontes. Exemplo fictício em referencias/exemplo.md.

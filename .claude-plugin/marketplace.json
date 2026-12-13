@@ -22,6 +22,11 @@
       "name": "medre-social",
       "source": "./plugins/medre-social",
       "description": "Skills de social media da Medre: estratégia de conteúdo, calendário editorial, legendas e briefings para design e edição."
+    },
+    {
+      "name": "medre-cs",
+      "source": "./plugins/medre-cs",
+      "description": "Skills de atendimento e coordenação de clientes da Medre: onboarding de cliente novo, reuniões e mensagens ao cliente."
     }
   ]
 }

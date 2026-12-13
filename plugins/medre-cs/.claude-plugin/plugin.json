@@ -1,0 +1,8 @@
+{
+  "name": "medre-cs",
+  "version": "0.1.0",
+  "description": "Skills de atendimento e coordenação de clientes da Medre: onboarding de cliente novo, reuniões e mensagens ao cliente.",
+  "author": {
+    "name": "Medre"
+  }
+}

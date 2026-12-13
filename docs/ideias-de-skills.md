@@ -9,6 +9,7 @@ Backlog de skills para o time da Medre. Prioridade pensada em frequência de uso
 
 - `calendario-editorial` (plugin `medre-social`): primeira versão testada com caso fictício. Falta testar com um cliente real e validar com o time de social media.
 - `mensagem-resultados-mes` (plugin `medre-trafego`): feita a partir das mensagens mensais do Squad Academias e testada com casos fictícios. Falta testar com um mês real e validar com o Mau e os coordenadores. Cobre a mensagem que vai ao cliente; o relatório completo continua no Criativivo.
+- `onboarding-cliente` (plugin `medre-cs`): feita a partir do manual de onboarding de clientes da Medre, do formulário de diagnóstico e das tarefas automáticas do ERP; testada com dois casos fictícios. Falta testar com um cliente real, validar com os coordenadores e confirmar se D+N conta dias úteis.
 
 ## Prioridade alta
 
@@ -29,9 +30,6 @@ Transforma a conversa com o cliente ou com o gestor de tráfego num briefing com
 Precisa: checklist do que sempre falta nos briefings hoje.
 
 ## Prioridade média
-
-### `onboarding-cliente` (plugin `medre-cs`)
-Checklist e mensagens de boas-vindas para cliente novo: acessos (BM, conta de anúncio, GA4, GTM, domínio), coleta de briefing, cronograma da primeira semana.
 
 ### `respostas-cs` (plugin `medre-cs`)
 Respostas padrão do CS para situações recorrentes (resultado abaixo do esperado, pedido de pausa, atraso de pagamento, pedido fora do escopo), no tom da Medre.
