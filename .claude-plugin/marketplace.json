@@ -17,6 +17,11 @@
       "name": "medre-trafego",
       "source": "./plugins/medre-trafego",
       "description": "Skills de tráfego pago e atendimento comercial dos clientes da Medre: análises, relatórios e diagnósticos no padrão da Medre."
+    },
+    {
+      "name": "medre-social",
+      "source": "./plugins/medre-social",
+      "description": "Skills de social media da Medre: estratégia de conteúdo, calendário editorial, legendas e briefings para design e edição."
     }
   ]
 }

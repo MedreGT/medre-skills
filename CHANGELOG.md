@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.0
+
+- Plugin novo `medre-social` com a skill `calendario-editorial`: calendário para o cliente aprovar na estrutura do calendário da Medre e pacote interno do squad com linha de raciocínio, pilares, checagens de data (referencias/checagens.md), briefing para design e edição, roteiro de captação e pendências.
+
 ## v0.3.0
 
 - Plugin novo `medre-trafego` com a skill `analise-atendimento-cliente`: análise semanal do atendimento comercial de um cliente, com resumo para o canal do ERP, documento em 9 seções e tabela de métricas com definição e base fixas (referencias/metricas.md).

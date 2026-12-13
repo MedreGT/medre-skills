@@ -25,6 +25,7 @@ Plugins atuais:
 
 - `medre-marca`: identidade visual e padrões de entrega.
 - `medre-trafego`: tráfego pago e atendimento comercial dos clientes.
+- `medre-social`: social media (estratégia de conteúdo, calendário, legendas).
 
 Plugins previstos (ver `docs/ideias-de-skills.md`): `medre-cs`, `medre-comercial`, `medre-dev`.
 

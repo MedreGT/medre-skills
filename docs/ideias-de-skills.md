@@ -7,6 +7,8 @@ Backlog de skills para o time da Medre. Prioridade pensada em frequência de uso
 - `identidade-visual-medre` (plugin `medre-marca`): marca tirada de materiais reais da Medre. Falta a Medre validar, o wordmark e o símbolo em SVG e o nome da fonte dos títulos.
 - `analise-atendimento-cliente` (plugin `medre-trafego`): primeira versão testada com caso fictício. Falta testar com dados reais do Lead Tracker e validar o formato com a Laura e os gestores.
 
+- `calendario-editorial` (plugin `medre-social`): primeira versão testada com caso fictício. Falta testar com um cliente real e validar com o time de social media.
+
 ## Prioridade alta
 
 ### `relatorio-performance-cliente` (plugin `medre-trafego`)

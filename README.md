@@ -8,6 +8,7 @@ Repositório oficial das skills do Claude usadas pelo time da Medre. Cada skill 
 |---|---|---|
 | `identidade-visual-medre` | Aplica paleta, tipografia, logo e padrão de entrega da Medre em qualquer documento, apresentação, planilha, PDF ou página | "Faz um relatório de uma página para a Medre explicando o que é tráfego pago" |
 | `analise-atendimento-cliente` | Analisa o atendimento comercial (WhatsApp) de um cliente na semana: onde o lead se perde, números com base fixa, recomendações para o cliente e ajustes do lado da Medre | "Faz a análise de atendimento do cliente X da semana passada" |
+| `calendario-editorial` | Monta o calendário editorial de um cliente no padrão da Medre: calendário para o cliente aprovar (visão geral, cronograma, uma página por publicação) e pacote interno do squad (estratégia, checagens de data, briefing de design e edição, captação) | "Monta o calendário da cliente X de 01/02 a 28/02, 3 posts por semana" |
 
 Ideias de próximas skills: [docs/ideias-de-skills.md](docs/ideias-de-skills.md)
 
@@ -44,4 +45,5 @@ Este repositório também é um marketplace de plugins do Claude Code:
 /plugin marketplace add MedreGT/medre-skills
 /plugin install medre-marca@medre-skills
 /plugin install medre-trafego@medre-skills
+/plugin install medre-social@medre-skills
 ```
