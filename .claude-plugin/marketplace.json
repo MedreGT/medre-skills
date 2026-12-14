@@ -16,7 +16,7 @@
     {
       "name": "medre-trafego",
       "source": "./plugins/medre-trafego",
-      "description": "Skills de tráfego pago e atendimento comercial dos clientes da Medre: análises, relatórios e diagnósticos no padrão da Medre."
+      "description": "Skills de tráfego pago e atendimento comercial dos clientes da Medre: análises, relatórios, mensagens de resultado e copy de anúncios no padrão da Medre."
     },
     {
       "name": "medre-social",

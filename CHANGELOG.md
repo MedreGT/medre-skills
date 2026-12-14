@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.0
+
+- Skill `copy-anuncios` no plugin `medre-trafego` (0.3.0): copy de Meta Ads e Google Ads em formato fixo (bloco por criativo, texto da arte para o design, anúncio responsivo de pesquisa e nota para o gestor), com limites de caracteres contados, tratamento único conferido verbo por verbo e regras para promessa de resultado, característica pessoal, antes e depois e clientes da saúde. Limites, botões e reescritas em referencias/limites-e-politicas.md.
+
 ## v0.6.0
 
 - Plugin novo `medre-cs` com a skill `onboarding-cliente`: kit do coordenador para o cliente que acabou de fechar, seguindo o manual de onboarding da Medre (referencias/etapas.md). Entrega o cronograma com datas reais e responsáveis, a pauta da reunião de onboarding com perguntas apontando a resposta do diagnóstico e o quadro de acessos, as mensagens de agendamento e de D+1 e a nota interna (promessa do comercial, desconto, choque com férias ou feriado).

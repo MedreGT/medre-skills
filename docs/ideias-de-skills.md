@@ -10,16 +10,13 @@ Backlog de skills para o time da Medre. Prioridade pensada em frequência de uso
 - `calendario-editorial` (plugin `medre-social`): primeira versão testada com caso fictício. Falta testar com um cliente real e validar com o time de social media.
 - `mensagem-resultados-mes` (plugin `medre-trafego`): feita a partir das mensagens mensais do Squad Academias e testada com casos fictícios. Falta testar com um mês real e validar com o Mau e os coordenadores. Cobre a mensagem que vai ao cliente; o relatório completo continua no Criativivo.
 - `onboarding-cliente` (plugin `medre-cs`): feita a partir do manual de onboarding de clientes da Medre, do formulário de diagnóstico e das tarefas automáticas do ERP; testada com dois casos fictícios. Falta testar com um cliente real, validar com os coordenadores e confirmar se D+N conta dias úteis.
+- `copy-anuncios` (plugin `medre-trafego`): feita a partir do pedido típico do gestor e do roteiro de anúncios de um cliente de academia; testada com dois casos fictícios (academia e odontologia). Falta testar com uma campanha real, juntar copies que performaram e validar com os gestores e a coordenação de design.
 
 ## Prioridade alta
 
 ### `relatorio-performance-cliente` (plugin `medre-trafego`)
 Monta o relatório mensal ou semanal de campanhas (Meta Ads e Google Ads) para o cliente: resumo executivo, investimento, leads, CPL, conversões, comparação com o período anterior, o que funcionou, o que não funcionou e próximos passos. Recebe export de planilha, prints ou dados colados. Hoje é a entrega mais repetida pelos gestores de tráfego.
 Precisa: um relatório aprovado como exemplo, lista de métricas que a Medre sempre mostra, metas por tipo de cliente.
-
-### `copy-anuncios` (plugin `medre-trafego`)
-Gera variações de copy para Meta Ads e Google Ads (títulos, textos principais, descrições, CTAs) a partir do briefing do cliente, respeitando limites de caracteres de cada plataforma e as políticas de anúncio (principalmente saúde e estética).
-Precisa: exemplos de copies que performaram bem, nichos atendidos, restrições por nicho.
 
 ### `documentacao-entrega` (plugin `medre-dev`)
 Padroniza a documentação que acompanha cada entrega (LP, site, ajuste, integração) para o time revisar antes de ir ao cliente: o que foi feito, links, como testar, pendências, acessos necessários.
