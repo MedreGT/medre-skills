@@ -6,7 +6,7 @@ Este arquivo é lido pelo Claude quando alguém do time da Medre pede para insta
 
 1. **Verifique o requisito.** Diga em uma linha que a pessoa precisa estar com **Settings > Capabilities > Code execution and file creation** ativado. Se ela não souber, peça para conferir antes de continuar.
 
-2. **Descubra as skills disponíveis.** Cada skill é uma pasta em `plugins/<plugin>/skills/<nome-da-skill>/` com um `SKILL.md` dentro. Liste para a pessoa o nome e a descrição de cada uma (campo `description` do frontmatter) e pergunte se ela quer todas ou só algumas. Se ela já disse "todas", não pergunte.
+2. **Descubra as skills disponíveis.** Cada skill é uma pasta em `plugins/medre/skills/<nome-da-skill>/` com um `SKILL.md` dentro. Liste para a pessoa o nome e a descrição de cada uma (campo `description` do frontmatter) e pergunte se ela quer todas ou só algumas. Se ela já disse "todas", não pergunte.
 
 3. **Prefira os pacotes prontos.** Se a página de Releases do repositório tiver arquivos `<nome-da-skill>.skill` na versão mais recente, use esses arquivos. Eles já estão empacotados e validados.
 

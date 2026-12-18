@@ -46,7 +46,7 @@ Este repositório também é um marketplace de plugins do Claude Code:
 
 ```
 /plugin marketplace add MedreGT/medre-skills
-/plugin install medre-marca@medre-skills
-/plugin install medre-trafego@medre-skills
-/plugin install medre-social@medre-skills
+/plugin install medre@medre-skills
 ```
+
+As skills aparecem como `medre:nome-da-skill` (por exemplo, `medre:copy-anuncios`). Para receber versões novas: `/plugin marketplace update medre-skills`. Quem instalou os plugins antigos (`medre-marca`, `medre-trafego`, `medre-social`, `medre-cs`) desinstala com `/plugin uninstall` e instala o `medre`.

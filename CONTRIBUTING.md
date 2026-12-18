@@ -6,7 +6,7 @@
 medre-skills/
 ├── .claude-plugin/marketplace.json   catálogo de plugins (Claude Code)
 ├── plugins/
-│   └── <plugin>/                     pacote de skills de um mesmo tema
+│   └── medre/                        o plugin com todas as skills
 │       ├── .claude-plugin/plugin.json
 │       └── skills/
 │           └── <nome-da-skill>/
@@ -21,23 +21,16 @@ medre-skills/
 └── CHANGELOG.md
 ```
 
-Plugins atuais:
-
-- `medre-marca`: identidade visual e padrões de entrega.
-- `medre-trafego`: tráfego pago e atendimento comercial dos clientes.
-- `medre-social`: social media (estratégia de conteúdo, calendário, legendas).
-- `medre-cs`: atendimento e coordenação de clientes (onboarding, reuniões, mensagens).
-
-Plugins previstos (ver `docs/ideias-de-skills.md`): `medre-comercial`, `medre-dev`.
+Todas as skills ficam num plugin só, `medre`, e aparecem no Claude Code como `medre:nome-da-skill`. Não crie plugin novo por área: a skill nova entra em `plugins/medre/skills/`.
 
 ## Criar uma skill nova
 
-1. Copie `_template/nome-da-skill/` para `plugins/<plugin>/skills/<nome-da-skill>/`.
+1. Copie `_template/nome-da-skill/` para `plugins/medre/skills/<nome-da-skill>/`.
 2. O `name` no frontmatter do `SKILL.md` precisa ser igual ao nome da pasta (minúsculas, números e hífens).
 3. Escreva a `description` pensando em quando o Claude deve usar a skill. Use as palavras que o time usa ao pedir a tarefa. Máximo de 1024 caracteres.
 4. Mantenha o `SKILL.md` enxuto. Material longo vai para `referencias/` e o `SKILL.md` aponta quando ler cada arquivo.
 5. Explique o porquê das regras, não só a regra. Coloque um exemplo de entrega aprovada em `templates/`.
-6. Se for um plugin novo, crie `plugins/<plugin>/.claude-plugin/plugin.json` e adicione o plugin em `.claude-plugin/marketplace.json`.
+6. Suba a versão em `plugins/medre/.claude-plugin/plugin.json` e em `.claude-plugin/marketplace.json`, para quem já instalou receber a mudança.
 7. Adicione a skill na tabela do `README.md`, com um prompt de teste.
 
 ## Testar

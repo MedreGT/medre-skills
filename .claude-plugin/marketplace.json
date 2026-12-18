@@ -5,28 +5,13 @@
   },
   "metadata": {
     "description": "Skills do Claude para o time da Medre: identidade visual, tráfego, CS e entregas.",
-    "version": "0.1.0"
+    "version": "0.8.0"
   },
   "plugins": [
     {
-      "name": "medre-marca",
-      "source": "./plugins/medre-marca",
-      "description": "Identidade visual e padrão de entrega da Medre para documentos, apresentações, planilhas, PDFs e páginas."
-    },
-    {
-      "name": "medre-trafego",
-      "source": "./plugins/medre-trafego",
-      "description": "Skills de tráfego pago e atendimento comercial dos clientes da Medre: análises, relatórios, mensagens de resultado e copy de anúncios no padrão da Medre."
-    },
-    {
-      "name": "medre-social",
-      "source": "./plugins/medre-social",
-      "description": "Skills de social media da Medre: estratégia de conteúdo, calendário editorial, legendas e briefings para design e edição."
-    },
-    {
-      "name": "medre-cs",
-      "source": "./plugins/medre-cs",
-      "description": "Skills de atendimento e coordenação de clientes da Medre: onboarding de cliente novo, reuniões e mensagens ao cliente."
+      "name": "medre",
+      "source": "./plugins/medre",
+      "description": "Todas as skills da Medre num plugin só: identidade visual, análise de atendimento, mensagem de resultados do mês, copy de anúncios, calendário editorial e onboarding de cliente."
     }
   ]
 }

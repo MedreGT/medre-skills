@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.0
+
+- As seis skills passam a ficar num plugin só, `medre`, como o superpowers: no Claude Code elas aparecem como `medre:nome-da-skill` e uma instalação traz todas (`/plugin install medre@medre-skills`). Saem os plugins `medre-marca`, `medre-trafego`, `medre-social` e `medre-cs`; quem instalou algum deles precisa desinstalar e instalar o `medre`.
+
 ## v0.7.0
 
 - Skill `copy-anuncios` no plugin `medre-trafego` (0.3.0): copy de Meta Ads e Google Ads em formato fixo (bloco por criativo, texto da arte para o design, anúncio responsivo de pesquisa e nota para o gestor), com limites de caracteres contados, tratamento único conferido verbo por verbo e regras para promessa de resultado, característica pessoal, antes e depois e clientes da saúde. Limites, botões e reescritas em referencias/limites-e-politicas.md.
